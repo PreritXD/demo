@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Luminous Studio — Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0e0e0e;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
+header{position:fixed;width:100%;top:0;left:0;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);z-index:1000}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+nav .logo{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:2px}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul li{font-size:14px;text-transform:uppercase;letter-spacing:1px}
+.hero{height:100vh;background:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1950&q=80')center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0.55)}
+.hero-content{position:relative;z-index:2}
+.hero h1{font-family:'Playfair Display',serif;font-size:64px;font-weight:600;margin-bottom:20px}
+.hero p{max-width:600px;margin:auto;margin-bottom:30px;font-size:18px;color:#ddd}
+.btn{display:inline-block;padding:12px 30px;border:1px solid #fff;font-size:14px;letter-spacing:1px;transition:0.3s}
+.btn:hover{background:#fff;color:#000}
+section{padding:100px 0}
+.section-title{text-align:center;margin-bottom:60px}
+.section-title h2{font-family:'Playfair Display',serif;font-size:42px;margin-bottom:10px}
+.section-title p{color:#aaa;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{overflow:hidden;position:relative}
+.card img{width:100%;height:400px;object-fit:cover;transition:0.6s}
+.card:hover img{transform:scale(1.1)}
+.card-overlay{position:absolute;bottom:0;left:0;width:100%;padding:20px;background:linear-gradient(to top,rgba(0,0,0,0.8),transparent)}
+.card-overlay h3{font-family:'Playfair Display',serif;font-size:20px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about img{width:100%;height:500px;object-fit:cover}
+.about h2{font-family:'Playfair Display',serif;font-size:40px;margin-bottom:20px}
+.about p{color:#bbb;margin-bottom:20px}
+.stats{display:flex;gap:40px;margin-top:20px}
+.stats div{font-size:28px;font-weight:600}
+.testimonials{background:#151515}
+.testimonial{max-width:700px;margin:auto;text-align:center}
+.testimonial p{font-size:20px;color:#ddd;margin-bottom:20px}
+.testimonial span{color:#888;font-size:14px;letter-spacing:1px}
+.contact{background:#0e0e0e;text-align:center}
+.contact h2{font-family:'Playfair Display',serif;font-size:38px;margin-bottom:20px}
+.contact p{color:#bbb;margin-bottom:30px}
+footer{padding:40px 0;background:#111;text-align:center;color:#777;font-size:14px}
+@media(max-width:900px){
+.about{grid-template-columns:1fr}
+.hero h1{font-size:42px}
+nav{padding:20px 10px}
+nav ul{gap:18px;margin-left:20px}
+.logo{margin-right:10px}
+}
+
+.hero h1{font-size:42px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<div class="logo">LUMINOUS</div>
+<ul>
+<li><a href="#work">Work</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Capturing Timeless Stories</h1>
+<p>Luxury photography studio specializing in weddings, portraits and commercial storytelling. Crafted with artistic precision and cinematic depth.</p>
+<a href="#contact" class="btn">Book a Session</a>
+</div>
+</section>
+
+<section id="work">
+<div class="container">
+<div class="section-title">
+<h2>Selected Work</h2>
+<p>A curated collection of our recent projects</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80" alt="Wedding">
+<div class="card-overlay"><h3>Weddings</h3></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="Portrait">
+<div class="card-overlay"><h3>Portraits</h3></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Commercial">
+<div class="card-overlay"><h3>Commercial</h3></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+<img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1000&q=80" alt="Studio">
+<div>
+<h2>About Our Studio</h2>
+<p>With a refined visual language and an eye for emotion, Luminous Studio blends documentary authenticity with editorial sophistication. Every frame is thoughtfully composed to preserve genuine moments.</p>
+<p>Our team works closely with each client to understand their vision, ensuring every project reflects individuality and timeless elegance.</p>
+<div class="stats">
+<div>12+<br><span style="font-size:14px;color:#888">Years Experience</span></div>
+<div>500+<br><span style="font-size:14px;color:#888">Projects</span></div>
+<div>40+<br><span style="font-size:14px;color:#888">Awards</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="testimonials">
+<div class="container">
+<div class="section-title">
+<h2>Client Words</h2>
+<p>What our clients say about working with us</p>
+</div>
+<div class="testimonial">
+<p>"Luminous Studio transformed our wedding into a cinematic masterpiece. Every image feels emotional and alive."</p>
+<span>— Sarah & Daniel</span>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+<h2>Let’s Create Something Beautiful</h2>
+<p>Ready to book your session or discuss a project? Get in touch with us today.</p>
+<a href="mailto:hello@luminousstudio.com" class="btn">hello@luminousstudio.com</a>
+</div>
+</section>
+
+<footer>
+© 2026 Luminous Studio. All Rights Reserved.
+</footer>
+
+</body>
+</html>
